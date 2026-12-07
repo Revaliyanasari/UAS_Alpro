@@ -14,6 +14,8 @@ import './styles/tokens.css';
 import './styles/global.css';
 import App from './App.jsx';
 import UpdatePrompt from './pwa/UpdatePrompt.jsx';
+// Dipasang sedini mungkin: menangkap tawaran instal browser (beforeinstallprompt) untuk halaman /instal.
+import './pwa/installPrompt.js';
 
 // Hosting yang menyisipkan lencana tetap di pojok kanan bawah (Netlify paket gratis) → beri ruang di bawah
 // agar tombol aplikasi tidak tertutup (token --inset-bottom di styles/tokens.css).

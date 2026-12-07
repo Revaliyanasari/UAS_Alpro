@@ -42,6 +42,9 @@ export default function WelcomePage() {
               {studentCopy.welcome.notYou.replace('{name}', student.nickname)}
             </Button>
           )}
+          <Button to="/instal" variant="ghost">
+            Cara Instal Aplikasi
+          </Button>
           <Button to="/pengaturan" variant="ghost">
             Pengaturan
           </Button>

@@ -1,0 +1,64 @@
+{
+  "title": "Cara Instal Aplikasi",
+  "intro": "Pasang Algebra Adventure di HP-mu. Nanti bisa dibuka langsung dari layar utama, seperti aplikasi biasa!",
+  "status": {
+    "installed": "Algebra Adventure sudah terpasang di perangkat ini. Buka lewat ikonnya di layar utama.",
+    "ready": "Perangkatmu bisa memasang Algebra Adventure dengan satu ketukan.",
+    "installNow": "Pasang sekarang",
+    "accepted": "Sip! Algebra Adventure sedang dipasang. Cari ikonnya di layar utama.",
+    "dismissed": "Tidak apa-apa. Kamu bisa memasangnya kapan saja lewat langkah di bawah.",
+    "insecure": "Pemasangan hanya bisa dari alamat resmi yang diawali https://. Buka Algebra Adventure dari alamat itu dulu.",
+    "noServiceWorker": "Browser ini belum mendukung pemasangan aplikasi. Coba buka lewat Google Chrome (Android) atau Safari (iPhone).",
+    "inAppBrowser": "Kamu membuka situs ini dari dalam aplikasi lain (misalnya WhatsApp atau Instagram). Salin alamatnya, lalu buka di Chrome atau Safari.",
+    "iosOtherBrowser": "Di iPhone, pemasangan paling mudah lewat Safari. Salin alamat situs ini, lalu buka di Safari.",
+    "desktop": "Di laptop, buka lewat Chrome atau Edge. Klik ikon instal di ujung kanan kolom alamat.",
+    "fallback": "Tidak bisa memasang? Tidak masalah. Algebra Adventure tetap bisa dipakai langsung di browser."
+  },
+  "tabs": {
+    "label": "Pilih jenis HP",
+    "android": "Android",
+    "ios": "iPhone (iOS)"
+  },
+  "nav": {
+    "prev": "Sebelumnya",
+    "next": "Berikutnya",
+    "stepOf": "Langkah {n} dari {total}",
+    "home": "Kembali ke Halaman Utama"
+  },
+  "guides": {
+    "android": {
+      "browser": "Google Chrome",
+      "steps": [
+        { "scene": "open", "text": "Buka website Algebra Adventure lewat Google Chrome." },
+        { "scene": "loaded", "text": "Tunggu sampai website selesai dimuat." },
+        { "scene": "menu", "text": "Ketuk menu titik tiga (⋮) di pojok kanan atas." },
+        { "scene": "menuItem", "text": "Pilih \"Instal aplikasi\" atau \"Tambahkan ke Layar Utama\"." },
+        { "scene": "confirm", "text": "Ikuti petunjuk yang muncul, lalu ketuk \"Instal\"." },
+        { "scene": "home", "text": "Selesai! Ikon Algebra Adventure muncul di layar utama. Ketuk untuk membukanya." }
+      ]
+    },
+    "ios": {
+      "browser": "Safari",
+      "steps": [
+        { "scene": "open", "text": "Buka website Algebra Adventure lewat Safari." },
+        { "scene": "share", "text": "Ketuk tombol Bagikan (kotak dengan panah ke atas)." },
+        { "scene": "menuItem", "text": "Pilih \"Tambahkan ke Layar Utama\" (Add to Home Screen)." },
+        { "scene": "confirm", "text": "Ketuk \"Tambah\" (Add) di pojok kanan atas." },
+        { "scene": "home", "text": "Selesai! Ikon Algebra Adventure muncul di layar utama. Ketuk untuk membukanya." }
+      ]
+    }
+  },
+  "illustration": {
+    "siteTitle": "Algebra Adventure",
+    "address": "algebra-adventure",
+    "loaded": "Selesai dimuat",
+    "androidMenu": ["Tab baru", "Riwayat", "Instal aplikasi", "Setelan"],
+    "iosMenu": ["Salin", "Tambahkan ke Layar Utama", "Tandai"],
+    "dialogTitle": "Instal aplikasi?",
+    "dialogInstall": "Instal",
+    "dialogCancel": "Batal",
+    "iosAdd": "Tambah",
+    "iosCancel": "Batal",
+    "appName": "Algebra"
+  }
+}

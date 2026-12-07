@@ -26,6 +26,7 @@ import QuizGamePage from './features/games/QuizGamePage.jsx';
 import MatchGamePage from './features/games/MatchGamePage.jsx';
 import AchievementsPage from './features/achievements/AchievementsPage.jsx';
 import LeaderboardPage from './features/leaderboard/LeaderboardPage.jsx';
+import InstallGuidePage from './features/install/InstallGuidePage.jsx';
 
 // Modul Guru dimuat terpisah agar tidak menambah muatan awal untuk siswa.
 const TeacherPage = lazy(() => import('./features/teacher/TeacherPage.jsx'));
@@ -59,6 +60,8 @@ export default function App() {
         <Route path="/pencapaian" element={<RequireStudent><AchievementsPage /></RequireStudent>} />
         <Route path="/pengaturan" element={<SettingsPage />} />
         <Route path="/tata" element={<TataGalleryPage />} />
+        {/* Panduan memasang aplikasi (PWA) — terbuka tanpa identitas siswa */}
+        <Route path="/instal" element={<InstallGuidePage />} />
         <Route
           path="/guru"
           element={

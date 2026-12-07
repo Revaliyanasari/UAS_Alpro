@@ -1,0 +1,169 @@
+/* Ilustrasi HP pada panduan instal. Semua warna dari tokens.css. */
+.phone {
+  display: block;
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  margin: 0 auto;
+  filter: drop-shadow(0 10px 18px rgba(46, 58, 56, 0.16));
+}
+.frame {
+  fill: var(--ink-900);
+}
+.screen {
+  fill: var(--color-bg);
+}
+.notch {
+  fill: var(--ink-600);
+}
+
+/* Browser */
+.toolbar {
+  fill: var(--cream-100);
+}
+.address {
+  fill: var(--color-surface);
+  stroke: var(--color-border);
+}
+.addressText {
+  font-family: var(--font-body);
+  font-size: 8px;
+  fill: var(--color-text-muted);
+}
+.dots {
+  fill: var(--ink-900);
+}
+.shareIcon {
+  fill: none;
+  stroke: var(--sky-700);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Isi halaman */
+.siteTitle {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 600;
+  fill: var(--teal-700);
+}
+.tileX2 {
+  fill: var(--tile-x2);
+}
+.tileX {
+  fill: var(--tile-x);
+}
+.tile1 {
+  fill: var(--tile-1);
+}
+.siteButton {
+  fill: var(--color-primary);
+}
+.line {
+  fill: var(--cream-100);
+}
+
+/* Menu, dialog, lembar */
+.dim {
+  fill: var(--ink-900);
+  opacity: 0.35;
+}
+.sheet {
+  fill: var(--color-surface);
+  stroke: var(--color-border);
+}
+.sheetBg {
+  fill: var(--cream-100);
+}
+.menuActive {
+  fill: var(--mint-200);
+}
+.menuText,
+.menuTextActive,
+.dialogTitle {
+  font-family: var(--font-body);
+  font-size: 10px;
+  fill: var(--color-text);
+}
+.menuTextActive {
+  font-weight: 800;
+  fill: var(--teal-700);
+}
+.dialogTitle {
+  font-size: 11px;
+  font-weight: 800;
+}
+.primaryPill {
+  fill: var(--color-primary);
+}
+.pillText {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 800;
+  fill: var(--color-primary-on);
+}
+
+/* Lencana "Selesai dimuat" */
+.okBadge {
+  fill: var(--color-ok-bg);
+}
+.okCheck {
+  fill: none;
+  stroke: var(--color-ok);
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.okText {
+  font-family: var(--font-body);
+  font-size: 10px;
+  font-weight: 800;
+  fill: var(--color-ok);
+}
+
+/* Layar utama */
+.wallpaper {
+  fill: var(--sky-100);
+}
+.otherApp {
+  fill: var(--color-surface);
+  opacity: 0.85;
+}
+.appIcon {
+  clip-path: inset(0 round 8px);
+}
+.appLabel {
+  font-family: var(--font-body);
+  font-size: 8px;
+  font-weight: 800;
+  fill: var(--ink-900);
+}
+
+/* Sorotan bagian yang diketuk (statis — bukan animasi ambient) */
+.ring {
+  fill: none;
+  stroke: var(--terra-500);
+  stroke-width: 3;
+  stroke-dasharray: 5 3;
+}
+.tap {
+  fill: var(--terra-500);
+  opacity: 0.85;
+}
+.highlight {
+  animation: pop var(--dur-screen) var(--ease-soft);
+  transform-box: fill-box;
+  transform-origin: center;
+}
+@keyframes pop {
+  from {
+    transform: scale(0.6);
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .highlight {
+    animation: none;
+  }
+}
